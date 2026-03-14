@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bollywood Music Player</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://unpkg.com/wavesurfer.js"></script>
+
+</head>
+
+<body>
+
+<div class="player">
+
+<header>
+
+<h1>🎧 Bollywood Music Player</h1>
+
+<button id="themeBtn">🌙</button>
+
+</header>
+
+<div class="search-box">
+
+<input id="searchInput" placeholder="Search Bollywood song">
+
+<button id="searchBtn">Search</button>
+
+</div>
+
+<div class="cover-container">
+
+<img id="cover" src="">
+
+</div>
+
+<h2 id="title">Song Title</h2>
+
+<p id="artist">Artist</p>
+
+<div id="waveform"></div>
+
+<div class="controls">
+
+<button id="prev">⏮</button>
+
+<button id="play">▶</button>
+
+<button id="next">⏭</button>
+
+</div>
+
+<div class="volume-box">
+
+<button id="muteBtn">🔊</button>
+
+<input type="range" id="volumeSlider" min="0" max="100" value="100">
+
+<span id="volumeValue">100%</span>
+
+</div>
+
+<h3>Playlist</h3>
+
+<ul id="playlist"></ul>
+
+<h3>Lyrics</h3>
+
+<div id="lyrics">Lyrics will appear here...</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
